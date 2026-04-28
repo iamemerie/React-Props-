@@ -20,7 +20,7 @@ const players = [
     team: "Paris Saint-Germain",
     nationality: "France",
     jerseyNumber: 7,
-    age: 26,
+    age: 19,
     image: "https://i.pinimg.com/736x/57/bc/77/57bc77c8f642fc5acd80717502cac70e.jpg"
   },
   {
@@ -29,7 +29,7 @@ const players = [
     nationality: "France",
     jerseyNumber: 7,
     age: 25,
-    image: "https://i.pinimg.com/736x/db/fe/c6/dbfec62248c40b7c3c0416935cea8be0.jpg"
+    image: "https://i.pinimg.com/736x/ad/70/90/ad7090acc4c99e8ef20d121f52af7a9f.jpg"
   }
 ]
 
